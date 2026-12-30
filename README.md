@@ -1,2 +1,2 @@
-# nann-s-portfolio-site
+# nann-portfolio-site
 nannのポートフォリオサイト
