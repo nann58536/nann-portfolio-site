@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>nann's Portfolio</title>
+    <meta
+      name="description"
+      content="nannのポートフォリオサイトです。3Dアート作品と、Webコーディング。"
+    />
+    <link rel="icon" href="./favicon.ico" />
+
+    <!-- OGP -->
+    <meta property="og:title" content="nann's Portfolio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://nann58536.github.io/nann-portfolio-site/"
+    />
+    <meta
+      property="og:image"
+      content="https://nann58536.github.io/nann-portfolio-site/img/img-web-myportfolio.png"
+    />
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=DotGothic16&family=Doto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- cssの読み込み -->
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner inner">
+        <h1 class="header__title">nann</h1>
+        <nav class="header__nav">
+          <a href="#d-art" class="header__link">3D Art</a>
+          <a href="#web-cording" class="header__link">Web Cording</a>
+          <a href="#service" class="header__link">Service</a>
+          <a href="#about" class="header__link">About</a>
+          <a href="#contact" class="header__link">Contact</a>
+          <div class="header__apps">
+            <a
+              href="https://x.com/nann3dcg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="header__app"
+              ><img src="./img/logo-x.png" alt="X（nannのアカウント）"
+            /></a>
+            <a
+              href="https://note.com/hamunikki"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="header__app"
+              ><img src="./img/logo-note.png" alt="note（nannのアカウント）"
+            /></a>
+          </div>
+        </nav>
+        <button
+          type="button"
+          id="js-button-drawer"
+          class="header__open drawer__icon"
+        ></button>
+      </div>
+    </header>
+
+    <div id="js-drawer" class="drawer-content">
+      <nav class="drawer-content__menu">
+        <div class="drawer-content__text">
+          <a href="#d-art" class="drawer-content__link">3D Art</a>
+          <a href="#web-cording" class="drawer-content__link">Web Cording</a>
+          <a href="#service" class="drawer-content__link">Service</a>
+          <a href="#about" class="drawer-content__link">About</a>
+          <a href="#contact" class="drawer-content__link">Contact</a>
+        </div>
+        <div class="drawer-content__apps">
+          <a
+            href="https://x.com/nann3dcg"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="drawer-content__app"
+            ><img src="./img/logo-x.png" alt="X（nannのアカウント）"
+          /></a>
+          <a
+            href="https://note.com/hamunikki"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="drawer-content__app"
+            ><img src="./img/logo-note.png" alt="note（nannのアカウント）"
+          /></a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mv">
+      <div class="mv__inner inner">
+        <span class="mv__text">3D Art /<br />Web Cording</span>
+        <div class="mv__image">
+          <img
+            src="./img/mv-bord.gif"
+            alt="エフェクターボードのエフェクターが起動してライトが点滅しているGIF動画"
+          />
+        </div>
+      </div>
+    </div>
+
+    <section id="d-art" class="d-art">
+      <div class="d-art__inner inner">
+        <h2 class="heading">3D Art</h2>
+        <div class="d-art__items">
+          <div class="d-art__item">
+            <img
+              src="./img/d-1.png"
+              class="js-clickable-img"
+              alt="部屋の隅に置かれている冷蔵庫と電子レンジ"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-2.png"
+              class="js-clickable-img"
+              alt="真夜中の高架下"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-3.png"
+              class="js-clickable-img"
+              alt="ぬいぐるみ風にデフォルメされた天使"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-4.png"
+              class="js-clickable-img"
+              alt="大量のポテトチップスの袋（モノクロ）に埋もれたアリクイのキャラクター"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-5.png"
+              class="js-clickable-img"
+              alt="暗闇で光るマルチストンプ（エフェクター）"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-6.png"
+              class="js-clickable-img"
+              alt="暗闇で光るエフェクター（複数）"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-7.png"
+              class="js-clickable-img"
+              alt="たまごかけごはんセット（きゅうりの漬物付き）"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-8.png"
+              class="js-clickable-img"
+              alt="コンビニのおでんを手に持って眺めるアリクイのキャラクター"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-9.png"
+              class="js-clickable-img"
+              alt="ぬいぐるみ風にデフォルメされた悪魔"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-10.png"
+              class="js-clickable-img"
+              alt="高架下で車のライトに照らされるアリクイのキャラクター（顔のアップ）"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-11.png"
+              class="js-clickable-img"
+              alt="高架下で車のライトに照らされるアリクイのキャラクター（引きの構図）"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-12.png"
+              class="js-clickable-img"
+              alt="黒板の前に理科室の椅子がいくつも散らばっている"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-13.png"
+              class="js-clickable-img"
+              alt="ケージに入った白いハムスター"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-14.png"
+              class="js-clickable-img"
+              alt="部屋のこたつの上にハムスターのケージが置かれている"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-15.png"
+              class="js-clickable-img"
+              alt="ハムスターの入ったケージの全体"
+            />
+          </div>
+          <div class="d-art__item">
+            <img
+              src="./img/d-16.png"
+              class="js-clickable-img"
+              alt="箱の穴からこちらを覗くハムスター"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="modal-overlay js-modal-overlay">
+        <img class="modal-photo js-modal-photo" />
+      </div>
+    </section>
+
+    <section id="web-cording" class="web-cording">
+      <div class="web-cording__inner inner">
+        <h2 class="heading">Web Cording</h2>
+        <div class="web-cording__text">
+          <p>
+            このポートフォリオサイトも自身で制作しております。<br
+              class="hidden-pc"
+            />ぜひ併せてご覧ください。
+          </p>
+        </div>
+        <div class="web-cording__items">
+          <div class="web-cording__item">
+            <a href="" class="web-cording__item-image"
+              ><img
+                src="./img/img-web-myportfolio.png"
+                alt="nannのポートフォリオサイト"
+              />
+            </a>
+            <a href="" class="web-cording__item-text">サイトを見る➡</a>
+          </div>
+          <div class="web-cording__item">
+            <a
+              href="https://nann58536.github.io/fictitious-cafe-site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="web-cording__item-image"
+              ><img src="./img/img-web2.png" alt="Sweet Delight" />
+            </a>
+            <a
+              href="https://nann58536.github.io/fictitious-cafe-site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="web-cording__item-text"
+              >サイトを見る➡</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="service" class="service">
+      <div class="service__inner inner">
+        <h2 class="heading">Service</h2>
+        <div class="service__items">
+          <div class="service__item">
+            <div class="service__item-image">
+              <img src="./img/service-web.png" alt="PCのドット絵" />
+            </div>
+            <h3 class="service__item-title">Webサイト制作</h3>
+            <p class="service__item-text">
+              サイトの構成・レイアウトの<br />
+              ご提案から、デザインカンプの作成、<br />
+              コーディングまで対応いたします。
+            </p>
+          </div>
+          <div class="service__item">
+            <div class="service__item-image">
+              <img src="./img/service-revise.png" alt="戻る矢印のドット絵" />
+            </div>
+            <h3 class="service__item-title">Webサイト修正</h3>
+            <p class="service__item-text">
+              既存サイトのテキスト・画像の差し替えや、<br />
+              レイアウト・デザインの調整、<br />
+              表示崩れの修正などに対応いたします。
+            </p>
+          </div>
+          <div class="service__item">
+            <div class="service__item-image">
+              <img src="./img/service-art.png" alt="写真を示すドット絵" />
+            </div>
+            <h3 class="service__item-title">３Dイラスト制作</h3>
+            <p class="service__item-text">
+              Blenderを使用した3Dイラストや<br />
+              CG画像の制作を行います。<br />
+              ご希望のイメージや用途に合わせて<br />
+              制作いたします。
+            </p>
+          </div>
+          <div class="service__item">
+            <div class="service__item-image">
+              <img src="./img/service-fish.png" alt="さかなのドット絵" />
+            </div>
+            <h3 class="service__item-title">その他ご相談</h3>
+            <p class="service__item-text">
+              その他のご依頼についても、<br />
+              お気軽にご相談ください。<br />
+              ご要望をお伺いし、対応可能な範囲で<br />
+              柔軟に対応いたします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about__inner inner">
+        <h2 class="heading">About</h2>
+        <div class="about__box">
+          <div class="about__image">
+            <img
+              src="./img/nann.png"
+              alt="黒いハムスター（nannのプロフィール写真）"
+            />
+          </div>
+          <div class="about__content">
+            <p class="about__title">nann</p>
+            <p class="about__text">
+              岡山県出身。<br />
+              blenderを使用したデジタルイラスト<br
+                class="hidden-pc"
+              />の作成や、<br class="hidden-sp" />フリーランスでの<br
+                class="hidden-pc"
+              />Web制作を行っています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact__inner inner">
+        <h2 class="heading">Contact</h2>
+        <div class="contact__content">
+          <div class="contact__apps">
+            <div class="contact__app"><p>e-mail</p></div>
+            <div class="contact__app">
+              <img
+                class="contact__app-x"
+                src="./img/logo-x.png"
+                alt="X（nannのアカウント）"
+              />
+            </div>
+            <div class="contact__app">
+              <img
+                class="contact__app-note"
+                src="./img/logo-note-2.png"
+                alt="note（nannのアカウント）"
+              />
+            </div>
+          </div>
+          <div class="contact__accounts">
+            <p class="contact__account">nann58536@gmail.com</p>
+            <p class="contact__account">@nann3dcg</p>
+            <p class="contact__account">@hamunikki</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__inner inner">
+        <small class="footer__copyright">
+          &copy; 2027 nann's portfolio all rights reserved.
+        </small>
+      </div>
+    </footer>
+
+    <p class="page-top" id="js-page-top"><a href="#">➡</a></p>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
